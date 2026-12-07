@@ -1,0 +1,339 @@
+:root {
+  --fondo: #100e0c;
+  --tarjeta: #1b1815;
+  --texto: #f7f3ed;
+  --texto-claro: #b9b0a5;
+  --color-boton: #c5d7e7;
+  --borde: #39332d;
+  --ancho: 1100px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: var(--ancho);
+  margin: 0 auto;
+}
+
+/* Encabezado */
+
+.encabezado {
+  background: var(--tarjeta);
+  border-bottom: 1px solid var(--borde);
+}
+
+.contendor_marcas {
+  display: flex;
+  min-height: 70px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 90%;
+  max-width: var(--ancho);
+  margin: 0 auto;
+}
+
+.marca {
+  color: var(--texto);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.marca_icono {
+  color: var(--color-boton);
+}
+
+.navegacion {
+  display: flex;
+  gap: 20px;
+}
+
+.navegacion a,
+.enlace {
+  color: var(--texto-claro);
+  text-decoration: none;
+}
+
+.navegacion a:hover,
+.enlace:hover {
+  color: var(--texto);
+}
+
+/* Botones */
+
+.boton,
+.boton-pequeno {
+  display: inline-block;
+  padding: 10px 15px;
+  border-radius: 6px;
+  background: var(--color-boton);
+  color: #111;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.boton-pequeno {
+  padding: 8px 12px;
+}
+
+/* Presentación principal */
+
+.seccion {
+  padding: 60px 0;
+}
+
+.hero.seccion > .contenedor {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.etiqueta {
+  color: var(--color-boton);
+}
+
+.contenido.hero h1 {
+  font-size: 42px;
+  line-height: 1.1;
+}
+
+.descripcion {
+  color: var(--texto-claro);
+}
+
+.botones {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.hero-figura {
+  margin: 0;
+}
+
+.imagen-header {
+  display: block;
+  width: 100%;
+  height: 330px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Marcas debajo de la presentación */
+
+.marcas[aria-label] {
+  padding: 20px 0;
+  background: var(--tarjeta);
+  border-top: 1px solid var(--borde);
+  border-bottom: 1px solid var(--borde);
+}
+
+.contenedor.marcas {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.marcas_titulo {
+  color: var(--texto-claro);
+}
+
+.marcas_lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Títulos de sección */
+
+.encabezado-seccion {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.encabezado-seccion > p:last-child {
+  color: var(--texto-claro);
+}
+
+/* Las cuatro tarjetas: dos columnas */
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.tarjeta {
+  padding: 20px;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  background: var(--tarjeta);
+}
+
+.tarjeta_numero,
+.paso_numero {
+  color: var(--color-boton);
+  font-size: 24px;
+}
+
+.tarjeta p,
+.paso p {
+  color: var(--texto-claro);
+}
+
+/* Pasos numerados */
+
+.proceso {
+  background: #15120f;
+}
+
+.pasos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.paso {
+  padding: 15px;
+  border-top: 1px solid var(--borde);
+}
+
+/* Contacto */
+
+section.contacto {
+  padding: 40px 0;
+  background: #283a49;
+}
+
+.contenedor.contacto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Footer y carrusel */
+
+.pie-pagina {
+  padding: 40px 0;
+  background: var(--tarjeta);
+}
+
+.galeria_encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.galeria_pasante {
+  display: flex;
+  gap: 10px;
+}
+
+.galeria_pasante a {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid var(--borde);
+  border-radius: 50%;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.carrusel {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 5px 5px 18px;
+  scroll-snap-type: x mandatory;
+}
+
+.foto {
+  flex: 0 0 38%;
+  min-width: 250px;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  background: var(--fondo);
+  scroll-snap-align: start;
+}
+
+.foto img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Tabletas */
+
+@media (max-width: 800px) {
+  .pasos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Celulares */
+
+@media (max-width: 600px) {
+  .contendor_marcas {
+    flex-wrap: wrap;
+    padding: 12px 0;
+  }
+
+  .navegacion {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .hero.seccion > .contenedor {
+    grid-template-columns: 1fr;
+  }
+
+  .imagen-header {
+    height: 250px;
+  }
+
+  .contenedor.marcas,
+  .contenedor.contacto,
+  .galeria_encabezado {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tarjetas,
+  .pasos {
+    grid-template-columns: 1fr;
+  }
+
+  .foto {
+    flex-basis: 85%;
+  }
+}

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conejos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="encabezado" id="inicio">
+        <div class="contendor_marcas">
+            <a class="marca" href="#inicio" aria-label="Hogar de conejos">
+                <span class="marca_icono" aria-hidden="true">🐇</span> hogar de conejos
+            </a>
+
+            <nav class="navegacion" aria-label="Navegacion principal">
+                <a href="#inicio">Inicio</a>
+                <a href="#cuidados">Cuidados</a>
+                <a href="#proceso">Guía</a>
+                <a href="#galeria">Galeria</a>
+            </nav>
+            <a class="boton-pequeno" href="#contacto">Contacto</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero seccion" aria-labelledby="titulo-inicial">
+            <div class="contenedor hero">
+                <div class="contenido hero">
+                    <p class="etiqueta">Un conejo y hogar gfeliz empieza con buenos cuidados</p>
+                    <h1 id="titulo-inicial">Bienvenido a nuestro sitio web de conejos</h1>
+                    <p class="descripcion">Aquí encontrarás información sobre cómo cuidar a tu conejo, consejos de alimentación, y mucho más.</p>
+
+                    <div class="botones">
+                        <a class="boton" href="#cuidados">Aprende más</a>
+                        <a class="enlace" href="#proceso">Ver guía</a>
+                    </div>
+                </div>
+
+                <figure class="hero-figura">
+                    <img 
+                    class="imagen-header"
+                    src="img/conejo.jpg"
+                    alt="conejo portada">
+                </figure>
+            </div>
+        </section>
+
+        <section class="marcas" aria-label="Marcas y comunidades">
+            <div class="contenedor marcas">
+                <p class="marcas_titulo"> Recursos para una vida feliz de tu conejo</p>
+                <ul class="marcas_lista">
+                    <li>Heno Dorado</li>
+                    <li>Patitas</li>
+                    <li>Casa Conejo</li>
+                    <li>Amigos Peludos</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="seccion cuidados" id="cuidados" aria-labelledby="titulo-cuidados">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <p class="etiqueta">Lo que tu conejo necesita</p>
+                    <h2 id="titulo-cuidados">Cuidados esenciales para tu conejo</h2>
+                    <p>Conoce algunos apsectos basicos para cuidar a tu compañero
+                        todos los dias.
+                    </p>
+                </div>
+
+                <div class="tarjetas">
+                    <article class="tarjeta">
+                        <span class="tarjeta_numero" aria-hidden="true">1</span>
+                        <h3>Alimentación</h3>
+                        <p>Proporciona una dieta equilibrada con heno, verduras frescas y pellets de calidad.</p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <span class="tarjeta_numero" aria-hidden="true">2</span>
+                        <h3>Espacio seguro</h3>
+                        <p>Asegúrate de que tu conejo tenga suficiente espacio para moverse y jugar diariamente.</p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <span class="tarjeta_numero" aria-hidden="true">3</span>
+                        <h3>Salud y Veterinario</h3>
+                        <p>Programa revisiones con un profesional que tenga experiencia en conejos.</p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <span class="tarjeta_numero" aria-hidden="true">4</span>
+                        <h3>Juego y compañia</h3>
+                        <p>Dedica tiempo al juego tranquilo y deja que se acerque a su propio ritmo.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion proceso" id="proceso" aria-labelledby="titulo-proceso">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <p class="etiqueta">Guía paso a paso</p>
+                    <h2 id="titulo-proceso">Cómo cuidar a tu conejo</h2>
+                </div>
+
+                <ol class="pasos">
+                    <li class="paso">
+                        <span class="paso_numero">01</span>
+                        <h3>Informate</h3>
+                        <p>Conoce sus necesidades y habitos antes de llevarlo a casa.</p>
+                    </li>
+
+                    <li class="paso">
+                        <span class="paso_numero">02</span>
+                        <h3>Prepara su espacio</h3>
+                        <p>Acondiciona un lugar tranquilo, protegido y con espacio suficiente.</p>
+                    </li>
+
+                    <li class="paso">
+                        <span class="paso_numero">03</span>
+                        <h3>Busca orientacion</h3>
+                        <p>Consulta a un veterinario sobre su alimentación y salud.</p>
+                    </li>
+
+                    <li class="paso">
+                        <span class="paso_numero">04</span>
+                        <h3>Construye confianza</h3>
+                        <p> Acércate con calma y dale tiempo para adaptarse.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="contacto" id="contacto" aria-labelledby="titulo-contacto">
+            <div class="contenedor contacto">
+                <div>
+                    <p class="etiqueta">¿Tienes preguntas?</p>
+                    <h2 id="titulo-contacto">Contáctanos</h2>
+                </div>
+
+                <a class="boton" href="mailto: hogarconejo@gmail.com"> Escribenos </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <section class="galeria" id="galeria" aria-labelledby="titulo-galeria">
+            <div class="contenedor">
+                <div class="galeria_encabezado">
+                    <div>
+                        <p class="etiqueta">Un poco de ternura</p>
+                        <h2 id="titulo-galeria">Conoce a nuestros conejitos</h2>
+                    </div>
+
+                    <nav class="galeria_pasante" aria-label="controles de carrusel">
+                        <a href="#foto1" aria-label="Ir a la primera foto"><-</a>
+                        <a href="#foto6" aria-label="Ir a la tercera foto">-></a>
+                    </nav>
+                </div>
+
+                <div class="carrusel" tabindex="0" aria-label="Galeria de conejos">
+                    <figure class="foto" id="foto1">
+                        <img src="img/conejo1.jpg" alt="Conejo blanco con orejas largas">
+                    </figure>
+
+                    <figure class="foto" id="foto2">
+                        <img src="img/conejo2.jpg" alt="Conejo marrón comiendo zanahoria">
+                    </figure>
+
+                    <figure class="foto" id="foto3">
+                        <img src="img/conejo3.jpg" alt="Conejo gris descansando en la hierba">
+                    </figure>
+
+                    <figure class="foto" id="foto4">
+                        <img src="img/conejo4.jpg" alt="Conejo blanco jugando en el jardín">
+                    </figure>
+
+                    <figure class="foto" id="foto5">
+                        <img src="img/conejo5.jpg" alt="Conejo marrón durmiendo en una caja">
+                    </figure>
+
+                    <figure class="foto" id="foto6">
+                        <img src="img/conejo6.jpg" alt="Conejo gris corriendo en la hierba">
+                    </figure>
+
+                </div>
+            </div>
+        </section>
+    </footer>
+        
+</body>
+</html>
